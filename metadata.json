@@ -1,0 +1,6 @@
+{
+  "name": "Extractly",
+  "description": "Invoice & receipt processing workspace with automated extraction, validation rules, and human review queue.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
